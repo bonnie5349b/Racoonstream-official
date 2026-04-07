@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RacoonStream - Cuentas de Streaming Premium</title>
+  <meta name="description" content="Obtén acceso a cuentas premium de Netflix, Disney+, HBO y más con RacoonStream. Precios competitivos y soporte por WhatsApp.">
+  <link rel="canonical" href="https://racoonstream.com/">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">RacoonStream</p>
+      <h1>RacoonStream - Cuentas Premium</h1>
+      <p>Accede a cuentas de streaming exclusivas. Transfiere, envía tu comprobante y recibe tu cuenta al instante.</p>
+      <div class="steps-container">
+        <div class="step"><span>1</span> Elige tu plan</div>
+        <div class="step"><span>2</span> Realiza la transferencia</div>
+        <div class="step"><span>3</span> Envía el comprobante por WhatsApp</div>
+      </div>
+      <a class="primary-button" href="https://wa.me/7822320476?text=Hola%20quiero%20informaci%C3%B3n%20sobre%20sus%20cuentas%20de%20streaming" target="_blank" rel="noopener">Enviar mensaje por WhatsApp</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="catalogue-header">
+      <h2 class="section-title"></h2>
+    </section>
+    <section class="catalogue" id="product-grid">
+      <!-- Los productos se cargan dinámicamente desde script.js -->
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Contacto: WhatsApp <strong>7822320476</strong></p>
+    <p>Número de cuenta: <strong id="account-number">5101 2566 1706 3164</strong> 
+       <button class="copy-btn" onclick="copyToClipboard('5101256617063164')">Copiar</button>
+    </p>
+    <!-- Nota: Considera mover el panel de admin a una página separada por seguridad -->
+    <button id="admin-toggle" class="admin-button" aria-haspopup="true">Panel de Administración</button>
+  </footer>
+
+  <div id="admin-panel" class="admin-panel" style="display: none;">
+    <div class="admin-header">
+      <h3>Dashboard de Administración</h3>
+      <button id="close-admin" class="close-btn">&times;</button>
+    </div>
+    <div class="admin-new-product">
+      <h4>Agregar Nuevo Producto</h4>
+      <div class="admin-grid-inputs">
+        <input type="text" id="new-name" placeholder="Nombre (ej. Netflix Premium)">
+        <input type="text" id="new-price" placeholder="Precio (ej. $15.000)">
+        <input type="text" id="new-desc" placeholder="Descripción corta">
+        <input type="text" id="new-img" placeholder="URL de imagen (Unsplash/Directa)">
+      </div>
+      <button id="add-product" class="add-btn">＋ Añadir Producto</button>
+    </div>
+    <hr>
+    <div id="admin-sections-container"></div>
+    <div class="admin-actions">
+      <button id="save-changes" class="save-btn">Guardar Cambios</button>
+      <button id="reset-changes" class="reset-btn">Restablecer Todo</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
